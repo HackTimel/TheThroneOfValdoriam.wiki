@@ -2,4 +2,4 @@ Le projet "The Throne of Valdoriam" représente le fruit d'un travail collectif 
 
 
 
-Notre site internet : [the-throne-of-valdoriam.com](bit.ly/valdoriam)
+Notre site internet : bit.ly/valdoriam
